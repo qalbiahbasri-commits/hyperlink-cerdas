@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hyperlink Cerdas</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- ================= COVER ================= -->
+
+<div class="cover">
+
+    <div class="kotak">
+
+        <img src="assets/cover.jpg" alt="Cover">
+
+        <br><br>
+
+        <button onclick="mulai()">MULAI</button>
+
+    </div>
+
+</div>
+
+<!-- ================= PANDUAN ================= -->
+
+<div id="panduan" class="konten" style="display:none;">
+
+    <h2>Panduan Penggunaan</h2>
+
+    <p>Selamat datang di media pembelajaran <b>Hyperlink Cerdas</b>.</p>
+
+    <ol>
+
+        <li>Klik tombol <b>Lanjut</b> untuk memulai pembelajaran.</li>
+
+        <li>Baca tujuan pembelajaran.</li>
+
+        <li>Pelajari seluruh materi secara berurutan.</li>
+
+        <li>Kerjakan aktivitas pembelajaran.</li>
+
+        <li>Lanjutkan ke evaluasi.</li>
+
+    </ol>
+
+    <br>
+
+    <button onclick="kembaliCover()">KEMBALI</button>
+
+    <button onclick="lanjutTujuan()">LANJUT</button>
+
+</div>
+
+<!-- ================= TUJUAN ================= -->
+
+<div id="tujuan" class="konten" style="display:none;">
+
+    <h2>Tujuan Pembelajaran</h2>
+
+    <ol>
+
+        <li>Menjelaskan pengertian hyperlink.</li>
+
+        <li>Menjelaskan fungsi hyperlink.</li>
+
+        <li>Mengidentifikasi manfaat hyperlink.</li>
+
+        <li>Menerapkan hyperlink pada media presentasi.</li>
+
+    </ol>
+
+    <br>
+
+    <button onclick="kembaliPanduan()">KEMBALI</button>
+
+    <button onclick="keMateri1()">LANJUT</button>
+
+</div>
+
+<!-- ================= MATERI 1 ================= -->
+
+<div id="materi1" class="konten" style="display:none;">
+
+    <h2>Materi 1</h2>
+
+    <img src="assets/materi1.jpg" width="500">
+
+    <h3>Pengertian Hyperlink</h3>
+
+    <p>
+
+        Hyperlink adalah tautan yang menghubungkan satu halaman,
+        dokumen, slide, atau objek ke halaman lainnya sehingga
+        memudahkan perpindahan informasi.
+
+    </p>
+
+    <button onclick="kembaliTujuan()">KEMBALI</button>
+
+    <button onclick="keMateri2()">LANJUT</button>
+
+</div>
+
+<!-- ================= MATERI 2 ================= -->
+
+<div id="materi2" class="konten" style="display:none;">
+
+    <h2>Materi 2</h2>
+
+    <img src="assets/materi2.jpg" width="500">
+
+    <h3>Fungsi Hyperlink</h3>
+
+    <ul>
+
+        <li>Menghubungkan halaman.</li>
+
+        <li>Mempermudah navigasi.</li>
+
+        <li>Membuka file lain.</li>
+
+        <li>Menghubungkan ke website.</li>
+
+        <li>Menghubungkan ke email.</li>
+
+    </ul>
+
+    <button onclick="kembaliMateri1()">KEMBALI</button>
+
+    <button onclick="keMateri3()">LANJUT</button>
+
+</div>
+
+<!-- ================= MATERI 3 ================= -->
+
+<div id="materi3" class="konten" style="display:none;">
+
+    <h2>Materi 3</h2>
+
+    <img src="assets/materi3.jpg" width="500">
+
+    <h3>Langkah Membuat Hyperlink</h3>
+
+    <ol>
+
+        <li>Pilih teks atau gambar.</li>
+
+        <li>Klik menu Insert.</li>
+
+        <li>Pilih Hyperlink.</li>
+
+        <li>Tentukan tujuan hyperlink.</li>
+
+        <li>Klik OK.</li>
+
+    </ol>
+
+    <button onclick="kembaliMateri2()">KEMBALI</button>
+
+    <button onclick="keAktivitas()">LANJUT</button>
+
+</div>
+
+<!-- ================= AKTIVITAS ================= -->
+
+<div id="aktivitas" class="konten" style="display:none;">
+
+    <h2>Aktivitas Pembelajaran</h2>
+
+    <img src="assets/aktivitas.jpg" width="500">
+
+    <h3>Pilih jawaban yang benar!</h3>
+
+    <p><b>Apa fungsi utama hyperlink?</b></p>
+
+    <button onclick="cekJawaban(true)">
+        Menghubungkan halaman atau dokumen
+    </button>
+
+    <br><br>
+
+    <button onclick="cekJawaban(false)">
+        Menghapus slide presentasi
+    </button>
+
+    <br><br>
+
+    <button onclick="cekJawaban(false)">
+        Mengubah warna teks
+    </button>
+
+    <br><br>
+
+    <button onclick="cekJawaban(false)">
+        Memperbesar ukuran gambar
+    </button>
+
+    <br><br>
+
+    <p id="hasilAktivitas"></p>
+
+    <button onclick="kembaliMateri3()">KEMBALI</button>
+
+    <button id="btnEvaluasi"
+            onclick="keEvaluasi()"
+            style="display:none;">
+
+        LANJUT KE EVALUASI
+
+    </button>
+
+</div>
+<!-- ================= EVALUASI ================= -->
+
+<div id="evaluasi" class="konten" style="display:none;">
+
+    <h2>Evaluasi Pembelajaran</h2>
+
+    <img src="assets/evaluasi.jpg" alt="Evaluasi" width="500">
+
+    <h3 id="nomorSoal">Soal 1 dari 5</h3>
+
+    <p id="pertanyaan">
+        Pertanyaan akan muncul di sini.
+    </p>
+
+    <div class="pilihan">
+
+    <button id="pilihanA" class="jawaban" onclick="pilihJawaban(0)"></button>
+
+    <br><br>
+
+    <button id="pilihanB" class="jawaban" onclick="pilihJawaban(1)"></button>
+
+    <br><br>
+
+    <button id="pilihanC" class="jawaban" onclick="pilihJawaban(2)"></button>
+
+    <br><br>
+
+    <button id="pilihanD" class="jawaban" onclick="pilihJawaban(3)"></button>
+
+</div>
+
+    <br>
+
+    <button onclick="kembaliAktivitas()">
+        KEMBALI
+    </button>
+
+    <button onclick="soalBerikutnya()">
+        SELANJUTNYA
+    </button>
+
+</div>
+
+<!-- ================= HASIL NILAI ================= -->
+
+<div id="hasil" class="konten" style="display:none;">
+
+    <h2>Hasil Evaluasi</h2>
+
+    <h1 id="nilaiAkhir">100</h1>
+
+    <p id="kategoriNilai"></p>
+
+    <br>
+
+    <button onclick="ulangEvaluasi()">
+        🔄 Ulangi Evaluasi
+    </button>
+
+    <button onclick="keProfil()">
+        👤 Profil Penyusun
+    </button>
+
+    <button onclick="kembaliBeranda()">
+        🏠 Beranda
+    </button>
+
+</div>
+
+<!-- ================= PROFIL ================= -->
+
+<div id="profil" class="konten" style="display:none;">
+
+    <h2>Profil Penyusun</h2>
+
+    <img src="assets/profil.jpg" width="180" alt="Foto Profil">
+
+    <h3>youtube: youtube.com/channel/UCufviZ7GUlXFdlyo7lkp4vQ</h3>
+
+    <p>Email: @qalbiahbasri@gmail.com</p>
+
+    <p>
+        Media pembelajaran interaktif ini dibuat untuk membantu peserta didik memahami materi Hyperlink secara menarik dan mudah dipahami.
+    </p>
+
+    <button onclick="kembaliHasil()">
+        KEMBALI
+    </button>
+
+    <button onclick="kembaliBeranda()">
+        SELESAI
+    </button>
+
+</div>
+<audio id="bgMusic" loop>
+    <source src="assets/musik.mp3" type="audio/mpeg">
+</audio>
+<script src="js/script.js"></script>
+
+</body>
+</html>
